@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Circular background -->
+    <path
+        android:fillColor="#6706FF"
+        android:pathData="M24,0C10.745,0 0,10.745 0,24C0,37.255 10.745,48 24,48C37.255,48 48,37.255 48,24C48,10.745 37.255,0 24,0z"/>
+
+    <!-- Open book symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,14 L12,34 L24,28 L36,34 L36,14 L24,20 L12,14 Z M24,20 L24,28"/>
+
+    <!-- Graduation cap to indicate LMS -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,8 L36,16 L24,24 L12,16 L24,8 Z M24,24 L24,32"/>
+
+</vector>
